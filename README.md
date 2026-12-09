@@ -1,4 +1,4 @@
-# Ex. No.  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
+# Ex. No.5- SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
 ### DATE: 
 
 ## AIM:
@@ -17,6 +17,7 @@
 ###   4.	When the first part is selected then it will open in the blank space in the left side of the screen.
 ###   5.	Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
 ###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+<img width="861" height="801" alt="Screenshot 2026-12-09 160835" src="https://github.com/user-attachments/assets/205fdaa0-4082-4a6a-b004-0500473fecf8" />
 
 ## For Y-Axis Assembly
 ###   1.	Select Y-Axis Assembly from the visible list.
@@ -25,6 +26,7 @@
 ###   4.	When the first part is selected then it will open in the blank space in the left side of the screen.
 ###   5.	Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
 ###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+<img width="665" height="860" alt="Screenshot 2026-12-09 160911" src="https://github.com/user-attachments/assets/6508247f-e7e4-497d-8623-5267d38293da" />
 
 ## For Z-Axis Assembly
 ###   1.	Select Z-Axis Assembly from the visible list.
@@ -33,6 +35,7 @@
 ###   4.	When the first part is selected then it will open in the blank space in the left side of the screen.
 ###   5.	Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
 ###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+<img width="671" height="611" alt="Screenshot 2026-12-09 160925" src="https://github.com/user-attachments/assets/f01da555-516d-4d88-996b-c20a8c090af1" />
 
 ## For Complete-Axis Assembly
 ###   1.	Select Complete-Axis Assembly from the visible list.
@@ -41,27 +44,15 @@
 ###   4.	When the first part is selected then it will open in the blank space in the left side of the screen.
 ###   5.	Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
 ###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+<img width="497" height="687" alt="Screenshot 2026-12-09 160944" src="https://github.com/user-attachments/assets/115370cb-d26c-4fd3-8c74-20666f92c6d2" />
 
-## Playing with Axes
-###   1.	Move the x-axis slider or enter the value (within the given range) in the given text box and press/select ENTER. Now observe the movement of the x-axis assembly.
-###   2.	Move the y-axis slider or enter the value (within the given range) in the given text box and press/select ENTER. Now observe the movement of the y-axis assembly.
-###   3.	Move the z-axis slider or enter the value (within the given range) in the given text box and press/select ENTER. Now observe the movement of the z-axis assembly.
 
-## OUTPUT
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/3b394ffa-4aea-4e56-a12b-eccab47afee5)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/cf47ce68-c7b4-4cbc-b57f-ccd68b7bcbb7)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/803397cb-5685-4bc2-82c2-6b1d1e3a2eec)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/45ac4da8-f236-4e23-b0ce-a77aac6ac8b0)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/e00b82b4-9aff-400f-9c57-288254dc3cd2)
 
 ## Output:
+<img width="825" height="567" alt="Screenshot 2026-12-09 161006" src="https://github.com/user-attachments/assets/1ff1d006-b4cb-4b51-9f1e-04f998137bbb" />
 
-### Name: 
-### Register Number:
+### Name: SHARAN S
+### Register Number: 26016882
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
